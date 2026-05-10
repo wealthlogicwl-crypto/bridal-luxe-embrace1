@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
+import logo from "@/assets/logo-nikks.png";
 
 const links = [
   { to: "/", label: "Home" },
@@ -27,12 +28,13 @@ export function Navbar() {
       }`}
     >
       <div className="container-luxe flex items-center justify-between">
-        <Link to="/" className="flex items-center gap-2">
-          <span className="font-serif text-xl md:text-2xl tracking-wide">
-            Nikks<span className="text-rosegold">.</span>
+        <Link to="/" className="flex items-center gap-3">
+          <span className="size-11 md:size-12 rounded-full bg-ivory p-1 shadow-luxe flex items-center justify-center overflow-hidden">
+            <img src={logo} alt="Nikks Makeup Artist" className="h-full w-full object-contain" />
           </span>
-          <span className="hidden md:inline text-[10px] uppercase tracking-[0.3em] text-muted-foreground">
-            Makeup Artist
+          <span className="hidden sm:flex flex-col leading-tight">
+            <span className="font-serif text-lg md:text-xl tracking-wide">Nikks<span className="text-rosegold">.</span></span>
+            <span className="text-[9px] uppercase tracking-[0.3em] text-muted-foreground">Makeup Artist</span>
           </span>
         </Link>
 

@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { Instagram, Youtube, Phone, Mail, MapPin } from "lucide-react";
+import logo from "@/assets/logo-nikks.png";
 
 export function Footer() {
   return (
@@ -7,9 +8,14 @@ export function Footer() {
       <div className="container-luxe py-16 md:py-20">
         <div className="grid gap-12 md:grid-cols-4">
           <div className="md:col-span-2">
-            <h3 className="font-serif text-3xl">
-              Nikks<span className="text-rosegold">.</span>
-            </h3>
+            <div className="flex items-center gap-3">
+              <span className="size-14 rounded-full bg-ivory p-1.5 flex items-center justify-center">
+                <img src={logo} alt="Nikks Makeup Artist" className="h-full w-full object-contain" />
+              </span>
+              <h3 className="font-serif text-3xl">
+                Nikks<span className="text-rosegold">.</span>
+              </h3>
+            </div>
             <p className="mt-4 max-w-md text-muted-foreground leading-relaxed">
               Creating timeless beauty with elegance, artistry, and care — for
               brides, families, and aspiring artists across India and the world.
