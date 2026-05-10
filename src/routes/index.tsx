@@ -1,26 +1,41 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Navbar } from "@/components/site/Navbar";
+import { Footer } from "@/components/site/Footer";
+import { MobileCta, FloatingWhatsapp } from "@/components/site/MobileCta";
+import { Hero } from "@/components/site/Hero";
+import { About } from "@/components/site/About";
+import { ServicesPreview } from "@/components/site/ServicesPreview";
+import { AcademyPreview } from "@/components/site/AcademyPreview";
+import { GalleryGrid } from "@/components/site/GalleryGrid";
+import { Testimonials } from "@/components/site/Testimonials";
+import { CtaBanner } from "@/components/site/CtaBanner";
 
 export const Route = createFileRoute("/")({
-  component: Index,
+  head: () => ({
+    meta: [
+      { title: "Nikksmakeupartist · Luxury Bridal Makeup Artist in Mumbai" },
+      { name: "description", content: "Mumbai's signature luxury bridal makeup artist. HD, airbrush & destination wedding looks crafted by Nikita and team. Premium academy enrolling now." },
+    ],
+  }),
+  component: HomePage,
 });
 
-// IMPORTANT: Replace this placeholder. For sites with multiple pages (About, Services, Contact, etc.),
-// create separate route files (about.tsx, services.tsx, contact.tsx) — don't put all pages in this file.
-function PlaceholderIndex() {
+function HomePage() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
+    <div className="min-h-screen bg-onyx text-foreground">
+      <Navbar />
+      <main>
+        <Hero />
+        <About />
+        <ServicesPreview />
+        <AcademyPreview />
+        <GalleryGrid />
+        <Testimonials />
+        <CtaBanner />
+      </main>
+      <Footer />
+      <MobileCta />
+      <FloatingWhatsapp />
     </div>
   );
-}
-
-function Index() {
-  return <PlaceholderIndex />;
 }
