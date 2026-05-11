@@ -10,15 +10,16 @@ export function Footer() {
           <div className="md:col-span-2">
             <div className="flex items-center gap-3">
               <span className="size-14 rounded-full bg-ivory p-1.5 flex items-center justify-center">
-                <img src={logo} alt="Nikks Makeup Artist" className="h-full w-full object-contain" />
+                <img src={logo} alt="Nikks Makeup Artist" className="h-full w-full object-contain rounded-full" />
               </span>
               <h3 className="font-serif text-3xl">
                 Nikks<span className="text-rosegold">.</span>
               </h3>
             </div>
             <p className="mt-4 max-w-md text-muted-foreground leading-relaxed">
-              Creating timeless beauty with elegance, artistry, and care — for
-              brides, families, and aspiring artists across India and the world.
+              Luxury bridal artistry & makeup academy by Nikita Jain — based at
+              Solus, Hiranandani Estate, Thane West. Serving brides across
+              India and the world.
             </p>
             <div className="hairline w-24 mt-6" />
             <p className="mt-6 italic font-serif text-rosegold/90">
@@ -39,9 +40,18 @@ export function Footer() {
           <div>
             <h4 className="text-xs uppercase tracking-[0.3em] text-rosegold">Contact</h4>
             <ul className="mt-5 space-y-3 text-sm text-foreground/80">
-              <li className="flex items-center gap-2"><Phone size={14} className="text-rosegold" /> +91 99999 99999</li>
-              <li className="flex items-center gap-2"><Mail size={14} className="text-rosegold" /> hello@nikksmakeupartist.com</li>
-              <li className="flex items-center gap-2"><MapPin size={14} className="text-rosegold" /> Mumbai, India</li>
+              <li className="flex items-start gap-2">
+                <Phone size={14} className="text-rosegold mt-1 shrink-0" />
+                <a href="tel:+917710002234" className="hover:text-rosegold">+91 77100 02234</a>
+              </li>
+              <li className="flex items-start gap-2">
+                <Mail size={14} className="text-rosegold mt-1 shrink-0" />
+                <a href="mailto:nikitajain1397@gmail.com" className="hover:text-rosegold break-all">nikitajain1397@gmail.com</a>
+              </li>
+              <li className="flex items-start gap-2">
+                <MapPin size={14} className="text-rosegold mt-1 shrink-0" />
+                <span>Solus Building, 512, Hiranandani Estate, Thane West, Thane, Maharashtra 400607, India</span>
+              </li>
             </ul>
             <div className="mt-6 flex items-center gap-3">
               <a href="https://instagram.com/nikksmakeupartist" target="_blank" rel="noreferrer" className="p-2 rounded-full glass hover:text-rosegold" aria-label="Instagram"><Instagram size={16} /></a>
@@ -52,7 +62,7 @@ export function Footer() {
 
         <div className="mt-14 pt-6 border-t border-border flex flex-col md:flex-row gap-3 items-center justify-between text-xs text-muted-foreground">
           <p>© {new Date().getFullYear()} Nikksmakeupartist. All rights reserved.</p>
-          <p>Mumbai · Destination Weddings · International Bookings</p>
+          <p>Thane · Mumbai · Destination Weddings · International Bookings</p>
         </div>
       </div>
     </footer>
