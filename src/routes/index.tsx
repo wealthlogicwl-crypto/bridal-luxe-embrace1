@@ -3,7 +3,6 @@ import { Navbar } from "@/components/site/Navbar";
 import { Footer } from "@/components/site/Footer";
 import { MobileCta, FloatingWhatsapp } from "@/components/site/MobileCta";
 import { Hero } from "@/components/site/Hero";
-import { About } from "@/components/site/About";
 import { FounderStory } from "@/components/site/FounderStory";
 import { ServicesPreview } from "@/components/site/ServicesPreview";
 import { AcademyPreview } from "@/components/site/AcademyPreview";
@@ -27,7 +26,6 @@ function HomePage() {
       <Navbar />
       <main>
         <Hero />
-        <About />
         <FounderStory />
         <ServicesPreview />
         <AcademyPreview />

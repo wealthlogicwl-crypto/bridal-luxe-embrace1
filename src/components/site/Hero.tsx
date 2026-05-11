@@ -77,7 +77,7 @@ export function Hero() {
 
       {/* WhatsApp floating */}
       <a
-        href="https://wa.me/919999999999"
+        href="https://wa.me/917710002234"
         target="_blank"
         rel="noreferrer"
         className="md:hidden absolute right-4 bottom-24 z-20 size-12 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-luxe animate-float"
