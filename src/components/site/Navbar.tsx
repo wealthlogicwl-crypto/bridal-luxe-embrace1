@@ -51,7 +51,7 @@ export function Navbar() {
             </Link>
           ))}
           <a
-            href="https://wa.me/919999999999"
+            href="https://wa.me/917710002234"
             target="_blank"
             rel="noreferrer"
             className="px-5 py-2 rounded-full text-sm font-medium gradient-rosegold text-onyx hover-lift"
@@ -83,7 +83,7 @@ export function Navbar() {
               </Link>
             ))}
             <a
-              href="https://wa.me/919999999999"
+              href="https://wa.me/917710002234"
               className="mt-2 px-5 py-3 text-center rounded-full gradient-rosegold text-onyx font-medium"
             >
               Book Consultation

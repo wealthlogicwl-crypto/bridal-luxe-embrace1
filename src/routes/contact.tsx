@@ -45,7 +45,7 @@ function ContactPage() {
     }
     setErrors({});
     const text = `Hello Nikks team! I'd like to enquire.%0A%0AName: ${encodeURIComponent(parsed.data.name)}%0APhone: ${encodeURIComponent(parsed.data.phone)}%0AInterest: ${parsed.data.type}%0AEvent date: ${encodeURIComponent(parsed.data.date ?? "")}%0AMessage: ${encodeURIComponent(parsed.data.message ?? "")}`;
-    window.open(`https://wa.me/919999999999?text=${text}`, "_blank");
+    window.open(`https://wa.me/917710002234?text=${text}`, "_blank");
     setStatus("ok");
     e.currentTarget.reset();
   }
@@ -99,29 +99,29 @@ function ContactPage() {
 
             {/* Info */}
             <aside className="space-y-5">
-              <a href="https://wa.me/919999999999" target="_blank" rel="noreferrer" className="glass rounded-2xl p-5 flex items-center gap-4 hover-lift">
+              <a href="https://wa.me/917710002234" target="_blank" rel="noreferrer" className="glass rounded-2xl p-5 flex items-center gap-4 hover-lift">
                 <span className="size-12 rounded-full bg-[#25D366]/20 text-[#25D366] flex items-center justify-center"><MessageCircle /></span>
                 <div>
                   <div className="text-xs uppercase tracking-[0.25em] text-muted-foreground">Fastest reply</div>
                   <div className="font-serif text-xl">WhatsApp Us</div>
                 </div>
               </a>
-              <a href="tel:+919999999999" className="glass rounded-2xl p-5 flex items-center gap-4 hover-lift">
+              <a href="tel:+917710002234" className="glass rounded-2xl p-5 flex items-center gap-4 hover-lift">
                 <span className="size-12 rounded-full bg-rosegold/15 text-rosegold flex items-center justify-center"><Phone /></span>
                 <div>
                   <div className="text-xs uppercase tracking-[0.25em] text-muted-foreground">Call studio</div>
-                  <div className="font-serif text-xl">+91 99999 99999</div>
+                  <div className="font-serif text-xl">+91 77100 02234</div>
                 </div>
               </a>
-              <div className="glass rounded-2xl p-5 flex items-center gap-4">
+              <a href="mailto:nikitajain1397@gmail.com" className="glass rounded-2xl p-5 flex items-center gap-4 hover-lift">
                 <span className="size-12 rounded-full bg-rosegold/15 text-rosegold flex items-center justify-center"><Mail /></span>
                 <div>
                   <div className="text-xs uppercase tracking-[0.25em] text-muted-foreground">Email</div>
-                  <div className="text-sm">hello@nikksmakeupartist.com</div>
+                  <div className="text-sm break-all">nikitajain1397@gmail.com</div>
                 </div>
-              </div>
+              </a>
               <div className="glass rounded-2xl p-5">
-                <div className="flex items-center gap-3 text-sm"><MapPin size={18} className="text-rosegold" /> Bandra West, Mumbai, India</div>
+                <div className="flex items-start gap-3 text-sm"><MapPin size={18} className="text-rosegold mt-0.5 shrink-0" /> Solus Building, 512, Hiranandani Estate, Thane West, Thane, Maharashtra 400607, India</div>
                 <div className="flex items-center gap-3 text-sm mt-3"><Clock size={18} className="text-rosegold" /> Mon – Sat · 10am to 8pm</div>
                 <div className="flex items-center gap-3 mt-4">
                   <a href="https://instagram.com/nikksmakeupartist" target="_blank" rel="noreferrer" className="p-2 rounded-full bg-card hover:text-rosegold"><Instagram size={16} /></a>
