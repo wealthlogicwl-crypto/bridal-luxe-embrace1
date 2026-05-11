@@ -106,22 +106,22 @@ function ContactPage() {
                   <div className="font-serif text-xl">WhatsApp Us</div>
                 </div>
               </a>
-              <a href="tel:+919999999999" className="glass rounded-2xl p-5 flex items-center gap-4 hover-lift">
+              <a href="tel:+917710002234" className="glass rounded-2xl p-5 flex items-center gap-4 hover-lift">
                 <span className="size-12 rounded-full bg-rosegold/15 text-rosegold flex items-center justify-center"><Phone /></span>
                 <div>
                   <div className="text-xs uppercase tracking-[0.25em] text-muted-foreground">Call studio</div>
-                  <div className="font-serif text-xl">+91 99999 99999</div>
+                  <div className="font-serif text-xl">+91 77100 02234</div>
                 </div>
               </a>
-              <div className="glass rounded-2xl p-5 flex items-center gap-4">
+              <a href="mailto:nikitajain1397@gmail.com" className="glass rounded-2xl p-5 flex items-center gap-4 hover-lift">
                 <span className="size-12 rounded-full bg-rosegold/15 text-rosegold flex items-center justify-center"><Mail /></span>
                 <div>
                   <div className="text-xs uppercase tracking-[0.25em] text-muted-foreground">Email</div>
-                  <div className="text-sm">hello@nikksmakeupartist.com</div>
+                  <div className="text-sm break-all">nikitajain1397@gmail.com</div>
                 </div>
-              </div>
+              </a>
               <div className="glass rounded-2xl p-5">
-                <div className="flex items-center gap-3 text-sm"><MapPin size={18} className="text-rosegold" /> Bandra West, Mumbai, India</div>
+                <div className="flex items-start gap-3 text-sm"><MapPin size={18} className="text-rosegold mt-0.5 shrink-0" /> Solus Building, 512, Hiranandani Estate, Thane West, Thane, Maharashtra 400607, India</div>
                 <div className="flex items-center gap-3 text-sm mt-3"><Clock size={18} className="text-rosegold" /> Mon – Sat · 10am to 8pm</div>
                 <div className="flex items-center gap-3 mt-4">
                   <a href="https://instagram.com/nikksmakeupartist" target="_blank" rel="noreferrer" className="p-2 rounded-full bg-card hover:text-rosegold"><Instagram size={16} /></a>
