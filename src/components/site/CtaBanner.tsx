@@ -24,7 +24,7 @@ export function CtaBanner() {
             Book Consultation <ArrowRight size={16} />
           </Link>
           <a
-            href="https://wa.me/919999999999"
+            href="https://wa.me/917710002234"
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full glass"

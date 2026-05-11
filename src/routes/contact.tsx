@@ -45,7 +45,7 @@ function ContactPage() {
     }
     setErrors({});
     const text = `Hello Nikks team! I'd like to enquire.%0A%0AName: ${encodeURIComponent(parsed.data.name)}%0APhone: ${encodeURIComponent(parsed.data.phone)}%0AInterest: ${parsed.data.type}%0AEvent date: ${encodeURIComponent(parsed.data.date ?? "")}%0AMessage: ${encodeURIComponent(parsed.data.message ?? "")}`;
-    window.open(`https://wa.me/919999999999?text=${text}`, "_blank");
+    window.open(`https://wa.me/917710002234?text=${text}`, "_blank");
     setStatus("ok");
     e.currentTarget.reset();
   }
@@ -99,7 +99,7 @@ function ContactPage() {
 
             {/* Info */}
             <aside className="space-y-5">
-              <a href="https://wa.me/919999999999" target="_blank" rel="noreferrer" className="glass rounded-2xl p-5 flex items-center gap-4 hover-lift">
+              <a href="https://wa.me/917710002234" target="_blank" rel="noreferrer" className="glass rounded-2xl p-5 flex items-center gap-4 hover-lift">
                 <span className="size-12 rounded-full bg-[#25D366]/20 text-[#25D366] flex items-center justify-center"><MessageCircle /></span>
                 <div>
                   <div className="text-xs uppercase tracking-[0.25em] text-muted-foreground">Fastest reply</div>
