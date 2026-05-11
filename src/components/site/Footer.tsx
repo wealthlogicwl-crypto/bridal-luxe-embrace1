@@ -4,7 +4,7 @@ import logo from "@/assets/logo-nikks.png";
 
 export function Footer() {
   return (
-    <footer className="bg-onyx border-t border-border">
+    <footer className="bg-onyx border-t border-border pb-24 md:pb-0">
       <div className="container-luxe py-16 md:py-20">
         <div className="grid gap-12 md:grid-cols-4">
           <div className="md:col-span-2">
