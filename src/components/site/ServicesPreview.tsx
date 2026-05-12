@@ -37,9 +37,9 @@ function PackageCard({ p, i }: { p: Pkg; i: number }) {
       style={{ transitionDelay: `${i * 70}ms` }}
     >
       {/* Image */}
-      <div className="relative aspect-[16/10] overflow-hidden">
+      <div className="relative aspect-[3/4] overflow-hidden bg-onyx/5">
         <img src={p.img} alt={p.title} loading="lazy"
-             className="h-full w-full object-cover transition-transform duration-[1.4s] group-hover:scale-110" />
+             className="h-full w-full object-cover object-top transition-transform duration-[1.4s] group-hover:scale-105" />
         <div className="absolute inset-0 bg-gradient-to-t from-onyx/80 via-onyx/20 to-transparent" />
         <div className="absolute top-4 left-4 inline-flex items-center gap-2 text-[10px] tracking-[0.25em] uppercase glass px-3 py-1.5 rounded-full text-ivory">
           {p.icon} {p.tag}
