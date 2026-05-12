@@ -43,7 +43,7 @@ export function GalleryGrid() {
                 src={it.src}
                 alt={it.label}
                 loading="lazy"
-                className="h-full w-full object-contain bg-onyx transition-transform duration-[1.4s] group-hover:scale-105"
+                className="h-full w-full object-cover transition-transform duration-[1.4s] group-hover:scale-110"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-onyx/80 via-transparent to-transparent opacity-80" />
               <figcaption className="absolute bottom-3 left-3 right-3 text-xs tracking-[0.2em] uppercase text-ivory/90">

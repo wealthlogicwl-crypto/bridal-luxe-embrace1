@@ -5,6 +5,7 @@ import { MobileCta, FloatingWhatsapp } from "@/components/site/MobileCta";
 import { Hero } from "@/components/site/Hero";
 import { FounderStory } from "@/components/site/FounderStory";
 import { ServicesPreview } from "@/components/site/ServicesPreview";
+import { AcademyPreview } from "@/components/site/AcademyPreview";
 import { GalleryGrid } from "@/components/site/GalleryGrid";
 import { Testimonials } from "@/components/site/Testimonials";
 import { CtaBanner } from "@/components/site/CtaBanner";
@@ -27,6 +28,7 @@ function HomePage() {
         <Hero />
         <FounderStory />
         <ServicesPreview />
+        <AcademyPreview />
         <GalleryGrid />
         <Testimonials />
         <CtaBanner />
