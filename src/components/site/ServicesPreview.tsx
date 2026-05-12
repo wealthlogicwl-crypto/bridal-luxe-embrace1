@@ -1,9 +1,12 @@
 import { Check, Sparkles, Crown, Gem, Wand2 } from "lucide-react";
 import { useReveal } from "@/hooks/use-reveal";
-import hero from "@/assets/hero-bride.jpg";
-import reception from "@/assets/bride-reception.jpg";
-import south from "@/assets/bride-south.jpg";
-import haldi from "@/assets/bride-haldi.jpg";
+import bgImg from "@/assets/svc-bg.jpg";
+import hdBridal from "@/assets/svc-hd-bridal.jpg";
+import luxuryTeam from "@/assets/svc-luxury-team.jpg";
+import nonBridalHd from "@/assets/svc-nonbridal-hd.jpg";
+import nonBridalLuxury from "@/assets/svc-nonbridal-luxury.jpg";
+import signatureNikita from "@/assets/svc-signature-nikita.jpg";
+import airbrush from "@/assets/svc-airbrush.jpg";
 
 const WHATSAPP = "https://wa.me/917710002234";
 
@@ -34,9 +37,9 @@ function PackageCard({ p, i }: { p: Pkg; i: number }) {
       style={{ transitionDelay: `${i * 70}ms` }}
     >
       {/* Image */}
-      <div className="relative aspect-[16/10] overflow-hidden">
+      <div className="relative aspect-[3/4] overflow-hidden bg-onyx/5">
         <img src={p.img} alt={p.title} loading="lazy"
-             className="h-full w-full object-cover transition-transform duration-[1.4s] group-hover:scale-110" />
+             className="h-full w-full object-cover object-top transition-transform duration-[1.4s] group-hover:scale-105" />
         <div className="absolute inset-0 bg-gradient-to-t from-onyx/80 via-onyx/20 to-transparent" />
         <div className="absolute top-4 left-4 inline-flex items-center gap-2 text-[10px] tracking-[0.25em] uppercase glass px-3 py-1.5 rounded-full text-ivory">
           {p.icon} {p.tag}
@@ -156,7 +159,7 @@ const bridal: Pkg[] = [
     price: "₹20,000",
     byline: "By Team Nikksmakeupartist",
     duration: "1.5 Hour Premium Session",
-    img: hero,
+    img: hdBridal,
     icon: <Gem size={12} className="text-rosegold" />,
     description: "Begin your special day with a flawless glam experience curated with soft, classy, and elegant bridal artistry — designed to enhance your natural beauty.",
     included: [
@@ -180,7 +183,7 @@ const bridal: Pkg[] = [
     byline: "By Team Nikksmakeupartist",
     badge: "5+ Yrs Artist",
     duration: "Approx. 2h 30m",
-    img: reception,
+    img: luxuryTeam,
     icon: <Crown size={12} className="text-rosegold" />,
     highlight: true,
     description: "The ultimate bridal transformation with luxury international products and expert artistry — designed for the modern, graceful bride.",
@@ -206,7 +209,7 @@ const nonBridal: Pkg[] = [
     tag: "HD Premium",
     title: "HD Premium Makeover Package",
     price: "₹6,500",
-    img: haldi,
+    img: nonBridalHd,
     icon: <Sparkles size={12} className="text-rosegold" />,
     included: ["HD Premium Makeup", "Professional Hairstyle", "Saree / Dupatta Draping"],
     products: "PAC, Forever 52, Milani, Kay Beauty, ELF Cosmetics, NYX Cosmetics & more",
@@ -225,7 +228,7 @@ const nonBridal: Pkg[] = [
     tag: "Luxury Glam",
     title: "Luxury Non-Bridal Makeover",
     price: "₹15,000",
-    img: south,
+    img: nonBridalLuxury,
     icon: <Crown size={12} className="text-rosegold" />,
     description: "Premium luxury makeover designed for modern glam looks with high-end products and detailed artistry.",
     included: ["Luxury Makeup", "Premium Hairstyle", "Saree / Dupatta Draping"],
@@ -248,7 +251,7 @@ const signature: Pkg[] = [
     tag: "Signature Bridal",
     title: "Luxury Bridal Package by Nikita Jain",
     price: "₹40,000",
-    img: hero,
+    img: signatureNikita,
     icon: <Crown size={12} className="text-rosegold" />,
     badge: "By Nikita",
     included: ["Bridal Makeup", "Hairstyle", "Draping"],
@@ -266,7 +269,7 @@ const signature: Pkg[] = [
     title: "Luxury Airbrush Bridal Package",
     price: "₹45,000",
     byline: "By Nikita Jain",
-    img: reception,
+    img: airbrush,
     icon: <Wand2 size={12} className="text-rosegold" />,
     badge: "By Nikita",
     description: "Luxury bridal makeover using high-end airbrush machinery for a flawless, lightweight, natural-looking finish.",
@@ -285,7 +288,13 @@ const signature: Pkg[] = [
 export function ServicesPreview() {
   useReveal();
   return (
-    <section id="services" className="bg-ivory text-onyx">
+    <section id="services" className="relative bg-ivory text-onyx">
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-0 opacity-[0.07] bg-fixed"
+        style={{ backgroundImage: `url(${bgImg})`, backgroundSize: "cover", backgroundPosition: "center" }}
+      />
+      <div className="relative">
       {/* Bridal */}
       <div className="container-luxe pt-20 md:pt-28 pb-12">
         <SectionHeader
@@ -327,6 +336,7 @@ export function ServicesPreview() {
             {signature.map((p, i) => <PackageCard key={p.title} p={p} i={i} />)}
           </div>
         </div>
+      </div>
       </div>
     </section>
   );
