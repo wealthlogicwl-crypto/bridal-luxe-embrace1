@@ -1,18 +1,20 @@
 import { useReveal } from "@/hooks/use-reveal";
-import hero from "@/assets/hero-bride.jpg";
-import south from "@/assets/bride-south.jpg";
-import reception from "@/assets/bride-reception.jpg";
-import haldi from "@/assets/bride-haldi.jpg";
-import studio from "@/assets/studio.jpg";
-import products from "@/assets/products.jpg";
+import pink from "@/assets/bride-pink.jpg";
+import redCouture from "@/assets/bride-red-couture.jpg";
+import orange from "@/assets/bride-orange.jpg";
+import roseGold from "@/assets/bride-rosegold.jpg";
+import ivory from "@/assets/bride-ivory.jpg";
+import redTraditional from "@/assets/bride-red-traditional.jpg";
+import team from "@/assets/bride-team.jpg";
 
 const items = [
-  { src: hero, label: "Royal Red", span: "row-span-2" },
-  { src: south, label: "South Indian Bride" },
-  { src: reception, label: "Reception Glam" },
-  { src: haldi, label: "Haldi Glow" },
-  { src: studio, label: "The Studio", span: "col-span-2" },
-  { src: products, label: "Luxury Kit" },
+  { src: pink, label: "Pink Couture Bride", span: "row-span-2" },
+  { src: orange, label: "Sunkissed Saffron" },
+  { src: roseGold, label: "Rose Gold Glam" },
+  { src: ivory, label: "Ivory Romance" },
+  { src: team, label: "Behind The Scenes", span: "col-span-2" },
+  { src: redTraditional, label: "Royal Red" },
+  { src: redCouture, label: "Crimson Editorial" },
 ];
 
 export function GalleryGrid() {
