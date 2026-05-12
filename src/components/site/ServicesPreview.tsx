@@ -1,9 +1,12 @@
 import { Check, Sparkles, Crown, Gem, Wand2 } from "lucide-react";
 import { useReveal } from "@/hooks/use-reveal";
-import hero from "@/assets/hero-bride.jpg";
-import reception from "@/assets/bride-reception.jpg";
-import south from "@/assets/bride-south.jpg";
-import haldi from "@/assets/bride-haldi.jpg";
+import bgImg from "@/assets/svc-bg.jpg";
+import hdBridal from "@/assets/svc-hd-bridal.jpg";
+import luxuryTeam from "@/assets/svc-luxury-team.jpg";
+import nonBridalHd from "@/assets/svc-nonbridal-hd.jpg";
+import nonBridalLuxury from "@/assets/svc-nonbridal-luxury.jpg";
+import signatureNikita from "@/assets/svc-signature-nikita.jpg";
+import airbrush from "@/assets/svc-airbrush.jpg";
 
 const WHATSAPP = "https://wa.me/917710002234";
 
