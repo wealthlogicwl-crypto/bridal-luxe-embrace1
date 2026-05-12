@@ -337,6 +337,7 @@ export function ServicesPreview() {
           </div>
         </div>
       </div>
+      </div>
     </section>
   );
 }
