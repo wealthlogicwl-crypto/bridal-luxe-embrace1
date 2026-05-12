@@ -288,7 +288,13 @@ const signature: Pkg[] = [
 export function ServicesPreview() {
   useReveal();
   return (
-    <section id="services" className="bg-ivory text-onyx">
+    <section id="services" className="relative bg-ivory text-onyx">
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-0 opacity-[0.07] bg-fixed"
+        style={{ backgroundImage: `url(${bgImg})`, backgroundSize: "cover", backgroundPosition: "center" }}
+      />
+      <div className="relative">
       {/* Bridal */}
       <div className="container-luxe pt-20 md:pt-28 pb-12">
         <SectionHeader
