@@ -1,4 +1,4 @@
-import { Check, GraduationCap, Sparkles, Crown, Scissors, TrendingUp, Award, Users, Star, ChevronDown } from "lucide-react";
+import { Check, GraduationCap, Sparkles, Crown, Scissors, TrendingUp, Award, Users, Star, ChevronDown, Info, ShieldAlert } from "lucide-react";
 import { useReveal } from "@/hooks/use-reveal";
 import { useState } from "react";
 import academyBg from "@/assets/bride-team.jpg";
@@ -176,9 +176,27 @@ function CourseCard({ c, i }: { c: Course; i: number }) {
       >
         {c.cta}
       </a>
+
+      {/* Per-course disclaimer */}
+      <div className="mt-5 pt-4 border-t border-rosegold/25">
+        <p className="flex gap-2 text-[11px] leading-relaxed text-rosegold/90 italic">
+          <Info size={13} className="shrink-0 mt-0.5 text-rosegold" />
+          Professional makeup kit, brushes, and products are not included in the course fees. Students are required to bring their own products and practice materials.
+        </p>
+      </div>
     </article>
   );
 }
+
+const guidelines = [
+  "Professional Makeup Kits are NOT included in any course.",
+  "Students are required to bring their own makeup products, brushes, tools, and practice materials for training sessions.",
+  "Product recommendations and guidance will be provided by the academy faculty.",
+  "Practice mannequins and demonstration support will be available during selected sessions only.",
+  "Certification will be provided upon successful course completion where applicable.",
+  "Course fees are non-refundable once enrollment is confirmed.",
+  "Limited seats available for each batch to ensure personalized learning experience.",
+];
 
 export function AcademyPreview() {
   useReveal();
@@ -223,6 +241,29 @@ export function AcademyPreview() {
         {/* Course cards */}
         <div className="mt-14 grid gap-6 md:gap-8 md:grid-cols-2 lg:grid-cols-3">
           {courses.map((c, i) => <CourseCard key={c.title} c={c} i={i} />)}
+        </div>
+
+        {/* Important Academy Guidelines */}
+        <div className="reveal mt-16 rounded-3xl border-2 border-rosegold/40 bg-gradient-to-br from-ivory to-rosegold/5 p-8 md:p-10 shadow-luxe">
+          <div className="flex flex-col md:flex-row md:items-center gap-4 md:gap-6 border-b border-rosegold/30 pb-5">
+            <span className="inline-flex items-center gap-2 self-start px-4 py-2 rounded-full bg-rosegold text-onyx text-[10px] tracking-[0.3em] uppercase font-medium">
+              <ShieldAlert size={14} /> Important Notice
+            </span>
+            <h3 className="font-serif text-2xl md:text-3xl text-onyx">
+              Important <span className="italic gradient-text">Academy Guidelines</span>
+            </h3>
+          </div>
+          <ul className="mt-6 grid gap-3 md:grid-cols-2">
+            {guidelines.map((g) => (
+              <li
+                key={g}
+                className="group flex gap-3 rounded-2xl border border-rosegold/25 bg-white/60 backdrop-blur p-4 transition-all hover:border-rosegold/60 hover:shadow-glow hover:bg-white/80"
+              >
+                <Info size={16} className="text-rosegold shrink-0 mt-0.5" />
+                <p className="text-sm text-onyx/80 leading-relaxed">{g}</p>
+              </li>
+            ))}
+          </ul>
         </div>
 
         {/* Certification banner */}
