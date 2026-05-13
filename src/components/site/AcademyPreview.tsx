@@ -243,6 +243,29 @@ export function AcademyPreview() {
           {courses.map((c, i) => <CourseCard key={c.title} c={c} i={i} />)}
         </div>
 
+        {/* Important Academy Guidelines */}
+        <div className="reveal mt-16 rounded-3xl border-2 border-rosegold/40 bg-gradient-to-br from-ivory to-rosegold/5 p-8 md:p-10 shadow-luxe">
+          <div className="flex flex-col md:flex-row md:items-center gap-4 md:gap-6 border-b border-rosegold/30 pb-5">
+            <span className="inline-flex items-center gap-2 self-start px-4 py-2 rounded-full bg-rosegold text-onyx text-[10px] tracking-[0.3em] uppercase font-medium">
+              <ShieldAlert size={14} /> Important Notice
+            </span>
+            <h3 className="font-serif text-2xl md:text-3xl text-onyx">
+              Important <span className="italic gradient-text">Academy Guidelines</span>
+            </h3>
+          </div>
+          <ul className="mt-6 grid gap-3 md:grid-cols-2">
+            {guidelines.map((g) => (
+              <li
+                key={g}
+                className="group flex gap-3 rounded-2xl border border-rosegold/25 bg-white/60 backdrop-blur p-4 transition-all hover:border-rosegold/60 hover:shadow-glow hover:bg-white/80"
+              >
+                <Info size={16} className="text-rosegold shrink-0 mt-0.5" />
+                <p className="text-sm text-onyx/80 leading-relaxed">{g}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+
         {/* Certification banner */}
         <div className="reveal mt-16 rounded-3xl bg-onyx text-ivory p-8 md:p-12 grid md:grid-cols-[1fr_auto] gap-6 items-center">
           <div>
