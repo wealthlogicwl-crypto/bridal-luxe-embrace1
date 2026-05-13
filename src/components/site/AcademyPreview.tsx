@@ -1,4 +1,4 @@
-import { Check, GraduationCap, Sparkles, Crown, Scissors, TrendingUp, Award, Users, Star, ChevronDown } from "lucide-react";
+import { Check, GraduationCap, Sparkles, Crown, Scissors, TrendingUp, Award, Users, Star, ChevronDown, Info, ShieldAlert } from "lucide-react";
 import { useReveal } from "@/hooks/use-reveal";
 import { useState } from "react";
 import academyBg from "@/assets/bride-team.jpg";
@@ -176,9 +176,27 @@ function CourseCard({ c, i }: { c: Course; i: number }) {
       >
         {c.cta}
       </a>
+
+      {/* Per-course disclaimer */}
+      <div className="mt-5 pt-4 border-t border-rosegold/25">
+        <p className="flex gap-2 text-[11px] leading-relaxed text-rosegold/90 italic">
+          <Info size={13} className="shrink-0 mt-0.5 text-rosegold" />
+          Professional makeup kit, brushes, and products are not included in the course fees. Students are required to bring their own products and practice materials.
+        </p>
+      </div>
     </article>
   );
 }
+
+const guidelines = [
+  "Professional Makeup Kits are NOT included in any course.",
+  "Students are required to bring their own makeup products, brushes, tools, and practice materials for training sessions.",
+  "Product recommendations and guidance will be provided by the academy faculty.",
+  "Practice mannequins and demonstration support will be available during selected sessions only.",
+  "Certification will be provided upon successful course completion where applicable.",
+  "Course fees are non-refundable once enrollment is confirmed.",
+  "Limited seats available for each batch to ensure personalized learning experience.",
+];
 
 export function AcademyPreview() {
   useReveal();
