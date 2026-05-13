@@ -10,7 +10,7 @@ export function Hero() {
         <img
           src={heroBride}
           alt="Luxury Indian bridal makeup by Nikks"
-          className="absolute inset-0 h-full w-full object-cover object-[60%_center] md:object-center scale-105"
+          className="absolute inset-0 h-full w-full object-cover object-[60%_top] md:object-[center_top] scale-105"
         />
         <div className="absolute inset-0" style={{ background: "var(--gradient-hero)" }} />
         <div className="absolute inset-0 bg-gradient-to-r from-onyx/80 via-onyx/30 to-transparent" />
