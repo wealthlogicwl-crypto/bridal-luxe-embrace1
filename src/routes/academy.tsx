@@ -92,8 +92,8 @@ function AcademyPage() {
         <AcademyPreview />
       </main>
       <Footer />
-      <MobileCta />
-      <FloatingWhatsapp />
+      <MobileCta phone={ACADEMY_PHONE} waNumber={ACADEMY_WA_NUM} message={consultMsg} />
+      <FloatingWhatsapp waNumber={ACADEMY_WA_NUM} message={consultMsg} />
     </div>
   );
 }
