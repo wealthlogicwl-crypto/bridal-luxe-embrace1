@@ -7,10 +7,10 @@ import { useReveal } from "@/hooks/use-reveal";
 import { Award, Users, Sparkles, GraduationCap } from "lucide-react";
 import studio from "@/assets/studio.jpg";
 
-const WHATSAPP = "https://wa.me/917710002234";
-const consultHref = `${WHATSAPP}?text=${encodeURIComponent(
-  "Hi Nikita, I'd like to book an Academy Consultation."
-)}`;
+const ACADEMY_WA_NUM = "919773226503";
+const ACADEMY_PHONE = "+919773226503";
+const consultMsg = "Hi Nikita, I'd like to book an Academy Consultation.";
+const consultHref = `https://wa.me/${ACADEMY_WA_NUM}?text=${encodeURIComponent(consultMsg)}`;
 
 export const Route = createFileRoute("/academy")({
   head: () => ({
