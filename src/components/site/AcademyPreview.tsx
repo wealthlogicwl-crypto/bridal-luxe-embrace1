@@ -9,8 +9,8 @@ import showcase4 from "@/assets/bride-red-couture.jpg";
 import showcase5 from "@/assets/bride-orange.jpg";
 import showcase6 from "@/assets/bride-red-traditional.jpg";
 
-const WHATSAPP = "https://wa.me/917710002234";
-const PHONE = "+917710002234";
+const WHATSAPP = "https://wa.me/919773226503";
+const PHONE = "+919773226503";
 
 type Course = {
   tag: string;
