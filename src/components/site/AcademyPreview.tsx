@@ -199,7 +199,7 @@ function CourseCard({ c, i }: { c: Course; i: number }) {
         <span className="inline-flex items-center gap-1.5 text-[10px] tracking-[0.25em] uppercase bg-onyx text-ivory px-3 py-1.5 rounded-full">
           {c.icon} {c.tag}
         </span>
-        <span className="text-[10px] tracking-[0.25em] uppercase text-onyx/60">{c.duration}</span>
+        <span className="text-[10px] tracking-[0.25em] uppercase text-onyx/75">{c.duration}</span>
         {c.seats === "limited" && (
           <span className="inline-flex items-center gap-1 text-[10px] tracking-[0.2em] uppercase px-2.5 py-1 rounded-full border border-rosegold/60 text-rosegold bg-rosegold/10">
             <Flame size={11} /> Limited Seats
@@ -211,12 +211,12 @@ function CourseCard({ c, i }: { c: Course; i: number }) {
 
       <div className="relative mt-4 flex items-end justify-between border-b border-onyx/10 pb-4">
         <div>
-          <div className="text-[10px] uppercase tracking-[0.3em] text-onyx/50">Investment</div>
+          <div className="text-[10px] uppercase tracking-[0.3em] text-onyx/70">Investment</div>
           <div className="font-serif text-3xl text-rosegold mt-1">{c.price}</div>
         </div>
       </div>
 
-      <p className="relative mt-5 text-sm text-onyx/70 leading-relaxed italic">{c.description}</p>
+      <p className="relative mt-5 text-sm text-onyx/85 leading-relaxed italic">{c.description}</p>
 
       <div className="relative mt-5">
         <div className="text-[10px] uppercase tracking-[0.3em] text-rosegold">What You'll Learn</div>
@@ -267,7 +267,7 @@ function ConsultationForm() {
         value={form.name}
         onChange={(e) => setForm({ ...form, name: e.target.value })}
         placeholder="Your name"
-        className="w-full rounded-2xl border border-rosegold/30 bg-white/80 px-4 py-3 text-sm text-onyx placeholder:text-onyx/40 focus:outline-none focus:border-rosegold focus:ring-2 focus:ring-rosegold/20"
+        className="w-full rounded-2xl border border-rosegold/30 bg-white/80 px-4 py-3 text-sm text-onyx placeholder:text-onyx/55 focus:outline-none focus:border-rosegold focus:ring-2 focus:ring-rosegold/20"
       />
       <input
         required
@@ -275,7 +275,7 @@ function ConsultationForm() {
         value={form.phone}
         onChange={(e) => setForm({ ...form, phone: e.target.value })}
         placeholder="Phone / WhatsApp"
-        className="w-full rounded-2xl border border-rosegold/30 bg-white/80 px-4 py-3 text-sm text-onyx placeholder:text-onyx/40 focus:outline-none focus:border-rosegold focus:ring-2 focus:ring-rosegold/20"
+        className="w-full rounded-2xl border border-rosegold/30 bg-white/80 px-4 py-3 text-sm text-onyx placeholder:text-onyx/55 focus:outline-none focus:border-rosegold focus:ring-2 focus:ring-rosegold/20"
       />
       <select
         value={form.course}
@@ -292,7 +292,7 @@ function ConsultationForm() {
         value={form.message}
         onChange={(e) => setForm({ ...form, message: e.target.value })}
         placeholder="Tell us about your goals…"
-        className="w-full rounded-2xl border border-rosegold/30 bg-white/80 px-4 py-3 text-sm text-onyx placeholder:text-onyx/40 focus:outline-none focus:border-rosegold focus:ring-2 focus:ring-rosegold/20"
+        className="w-full rounded-2xl border border-rosegold/30 bg-white/80 px-4 py-3 text-sm text-onyx placeholder:text-onyx/55 focus:outline-none focus:border-rosegold focus:ring-2 focus:ring-rosegold/20"
       />
       <button
         type="submit"
@@ -331,7 +331,7 @@ export function AcademyPreview() {
             <span className="italic gradient-text">Professional Courses</span>
           </h2>
           <div className="hairline w-20 mt-6 mx-auto" />
-          <p className="mt-5 text-onyx/70 leading-relaxed">
+          <p className="mt-5 text-onyx/85 leading-relaxed">
             Learn luxury makeup artistry, bridal beauty, hairstyling, saree draping, and beauty
             business skills through professional hands-on training designed for aspiring beauty artists.
           </p>
@@ -343,7 +343,7 @@ export function AcademyPreview() {
             <div key={s.l} className="rounded-2xl bg-white/70 backdrop-blur border border-rosegold/20 p-4 text-center">
               <div className="text-rosegold flex justify-center">{s.icon}</div>
               <div className="font-serif text-2xl mt-1 text-onyx">{s.n}</div>
-              <div className="text-[10px] uppercase tracking-[0.25em] text-onyx/60 mt-0.5">{s.l}</div>
+              <div className="text-[10px] uppercase tracking-[0.25em] text-onyx/75 mt-0.5">{s.l}</div>
             </div>
           ))}
         </div>
@@ -376,7 +376,7 @@ export function AcademyPreview() {
             >
               <div className="inline-flex items-center justify-center size-11 rounded-full bg-rosegold/15 text-rosegold">{p.icon}</div>
               <div className="mt-4 font-serif text-lg text-onyx">{p.t}</div>
-              <p className="mt-1.5 text-sm text-onyx/65 leading-relaxed">{p.d}</p>
+              <p className="mt-1.5 text-sm text-onyx/80 leading-relaxed">{p.d}</p>
             </div>
           ))}
         </div>
@@ -498,7 +498,7 @@ export function AcademyPreview() {
                 />
                 <div className="flex-1">
                   <div className="font-serif text-lg text-onyx">{f.q}</div>
-                  {open === i && <p className="mt-2 text-sm text-onyx/70 leading-relaxed">{f.a}</p>}
+                  {open === i && <p className="mt-2 text-sm text-onyx/85 leading-relaxed">{f.a}</p>}
                 </div>
               </button>
             ))}
