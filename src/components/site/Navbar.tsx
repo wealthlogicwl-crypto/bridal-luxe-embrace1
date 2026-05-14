@@ -70,14 +70,14 @@ export function Navbar() {
       </div>
 
       {open && (
-        <div className="md:hidden mt-3 mx-4 rounded-2xl glass p-6 animate-fade-up">
+        <div className="md:hidden mt-3 mx-4 rounded-2xl bg-ivory text-onyx p-6 animate-fade-up shadow-luxe border border-rosegold/30">
           <div className="flex flex-col gap-5">
             {links.map((l) => (
               <Link
                 key={l.to}
                 to={l.to}
                 onClick={() => setOpen(false)}
-                className="font-serif text-2xl text-foreground"
+                className="font-serif text-2xl text-onyx hover:text-rosegold transition-colors"
               >
                 {l.label}
               </Link>

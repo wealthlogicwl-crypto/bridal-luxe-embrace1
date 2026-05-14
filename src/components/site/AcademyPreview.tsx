@@ -2,15 +2,9 @@ import { Check, GraduationCap, Sparkles, Crown, Scissors, TrendingUp, Award, Use
 import { useReveal } from "@/hooks/use-reveal";
 import { useState } from "react";
 import academyBg from "@/assets/bride-team.jpg";
-import showcase1 from "@/assets/bride-pink.jpg";
-import showcase2 from "@/assets/bride-rosegold.jpg";
-import showcase3 from "@/assets/bride-ivory.jpg";
-import showcase4 from "@/assets/bride-red-couture.jpg";
-import showcase5 from "@/assets/bride-orange.jpg";
-import showcase6 from "@/assets/bride-red-traditional.jpg";
 
-const WHATSAPP = "https://wa.me/917710002234";
-const PHONE = "+917710002234";
+const WHATSAPP = "https://wa.me/919773226503";
+const PHONE = "+919773226503";
 
 type Course = {
   tag: string;
@@ -135,14 +129,6 @@ const microCopy = [
   { icon: <Star size={16} />, t: "Trusted by 200+ Students" },
 ];
 
-const transformations = [
-  { src: showcase1, label: "Pink Couture" },
-  { src: showcase2, label: "Rose Gold" },
-  { src: showcase3, label: "Ivory Romance" },
-  { src: showcase4, label: "Crimson Editorial" },
-  { src: showcase5, label: "Saffron Glow" },
-  { src: showcase6, label: "Royal Red" },
-];
 
 const trustPillars = [
   { icon: <Award size={20} />, t: "Student Certificates", d: "Industry-recognised certification handed to every graduate." },
@@ -199,7 +185,7 @@ function CourseCard({ c, i }: { c: Course; i: number }) {
         <span className="inline-flex items-center gap-1.5 text-[10px] tracking-[0.25em] uppercase bg-onyx text-ivory px-3 py-1.5 rounded-full">
           {c.icon} {c.tag}
         </span>
-        <span className="text-[10px] tracking-[0.25em] uppercase text-onyx/60">{c.duration}</span>
+        <span className="text-[10px] tracking-[0.25em] uppercase text-onyx/75">{c.duration}</span>
         {c.seats === "limited" && (
           <span className="inline-flex items-center gap-1 text-[10px] tracking-[0.2em] uppercase px-2.5 py-1 rounded-full border border-rosegold/60 text-rosegold bg-rosegold/10">
             <Flame size={11} /> Limited Seats
@@ -211,12 +197,12 @@ function CourseCard({ c, i }: { c: Course; i: number }) {
 
       <div className="relative mt-4 flex items-end justify-between border-b border-onyx/10 pb-4">
         <div>
-          <div className="text-[10px] uppercase tracking-[0.3em] text-onyx/50">Investment</div>
+          <div className="text-[10px] uppercase tracking-[0.3em] text-onyx/70">Investment</div>
           <div className="font-serif text-3xl text-rosegold mt-1">{c.price}</div>
         </div>
       </div>
 
-      <p className="relative mt-5 text-sm text-onyx/70 leading-relaxed italic">{c.description}</p>
+      <p className="relative mt-5 text-sm text-onyx/85 leading-relaxed italic">{c.description}</p>
 
       <div className="relative mt-5">
         <div className="text-[10px] uppercase tracking-[0.3em] text-rosegold">What You'll Learn</div>
@@ -267,7 +253,7 @@ function ConsultationForm() {
         value={form.name}
         onChange={(e) => setForm({ ...form, name: e.target.value })}
         placeholder="Your name"
-        className="w-full rounded-2xl border border-rosegold/30 bg-white/80 px-4 py-3 text-sm text-onyx placeholder:text-onyx/40 focus:outline-none focus:border-rosegold focus:ring-2 focus:ring-rosegold/20"
+        className="w-full rounded-2xl border border-rosegold/30 bg-white/80 px-4 py-3 text-sm text-onyx placeholder:text-onyx/55 focus:outline-none focus:border-rosegold focus:ring-2 focus:ring-rosegold/20"
       />
       <input
         required
@@ -275,7 +261,7 @@ function ConsultationForm() {
         value={form.phone}
         onChange={(e) => setForm({ ...form, phone: e.target.value })}
         placeholder="Phone / WhatsApp"
-        className="w-full rounded-2xl border border-rosegold/30 bg-white/80 px-4 py-3 text-sm text-onyx placeholder:text-onyx/40 focus:outline-none focus:border-rosegold focus:ring-2 focus:ring-rosegold/20"
+        className="w-full rounded-2xl border border-rosegold/30 bg-white/80 px-4 py-3 text-sm text-onyx placeholder:text-onyx/55 focus:outline-none focus:border-rosegold focus:ring-2 focus:ring-rosegold/20"
       />
       <select
         value={form.course}
@@ -292,7 +278,7 @@ function ConsultationForm() {
         value={form.message}
         onChange={(e) => setForm({ ...form, message: e.target.value })}
         placeholder="Tell us about your goals…"
-        className="w-full rounded-2xl border border-rosegold/30 bg-white/80 px-4 py-3 text-sm text-onyx placeholder:text-onyx/40 focus:outline-none focus:border-rosegold focus:ring-2 focus:ring-rosegold/20"
+        className="w-full rounded-2xl border border-rosegold/30 bg-white/80 px-4 py-3 text-sm text-onyx placeholder:text-onyx/55 focus:outline-none focus:border-rosegold focus:ring-2 focus:ring-rosegold/20"
       />
       <button
         type="submit"
@@ -331,7 +317,7 @@ export function AcademyPreview() {
             <span className="italic gradient-text">Professional Courses</span>
           </h2>
           <div className="hairline w-20 mt-6 mx-auto" />
-          <p className="mt-5 text-onyx/70 leading-relaxed">
+          <p className="mt-5 text-onyx/85 leading-relaxed">
             Learn luxury makeup artistry, bridal beauty, hairstyling, saree draping, and beauty
             business skills through professional hands-on training designed for aspiring beauty artists.
           </p>
@@ -343,7 +329,7 @@ export function AcademyPreview() {
             <div key={s.l} className="rounded-2xl bg-white/70 backdrop-blur border border-rosegold/20 p-4 text-center">
               <div className="text-rosegold flex justify-center">{s.icon}</div>
               <div className="font-serif text-2xl mt-1 text-onyx">{s.n}</div>
-              <div className="text-[10px] uppercase tracking-[0.25em] text-onyx/60 mt-0.5">{s.l}</div>
+              <div className="text-[10px] uppercase tracking-[0.25em] text-onyx/75 mt-0.5">{s.l}</div>
             </div>
           ))}
         </div>
@@ -366,43 +352,6 @@ export function AcademyPreview() {
           {courses.map((c, i) => <CourseCard key={c.title} c={c} i={i} />)}
         </div>
 
-        {/* Cinematic transformation showcase */}
-        <div className="reveal mt-20 md:mt-24">
-          <div className="text-center max-w-2xl mx-auto">
-            <p className="text-xs tracking-[0.35em] uppercase text-rosegold">Student Transformations</p>
-            <h3 className="mt-3 font-serif text-3xl md:text-4xl">
-              Cinematic <span className="italic gradient-text">before & after</span> bridal artistry.
-            </h3>
-            <p className="mt-3 text-onyx/65 text-sm md:text-base">
-              Real student work — soft lighting, editorial finish, hand-crafted under live mentorship.
-            </p>
-          </div>
-          <div className="mt-10 -mx-4 md:mx-0 overflow-x-auto scroll-smooth snap-x snap-mandatory pb-4">
-            <div className="flex gap-4 md:gap-5 px-4 md:px-0 md:grid md:grid-cols-3 md:gap-6">
-              {transformations.map((t, i) => (
-                <figure
-                  key={t.label}
-                  className="reveal snap-center shrink-0 w-[78%] sm:w-[55%] md:w-auto relative aspect-[3/4] overflow-hidden rounded-3xl group shadow-luxe"
-                  style={{ transitionDelay: `${i * 80}ms` }}
-                >
-                  <img
-                    src={t.src}
-                    alt={`Student transformation — ${t.label}`}
-                    loading="lazy"
-                    className="h-full w-full object-cover object-top transition-transform duration-[1.6s] group-hover:scale-110"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-onyx/80 via-onyx/10 to-transparent" />
-                  <figcaption className="absolute left-4 right-4 bottom-4 text-ivory">
-                    <div className="text-[10px] tracking-[0.3em] uppercase text-rosegold">By Student</div>
-                    <div className="font-serif text-xl mt-0.5">{t.label}</div>
-                  </figcaption>
-                  <span aria-hidden className="absolute top-3 right-3 text-[10px] tracking-[0.25em] uppercase glass px-3 py-1 rounded-full text-ivory">After</span>
-                </figure>
-              ))}
-            </div>
-          </div>
-        </div>
-
         {/* Trust pillars */}
         <div className="reveal mt-20 grid gap-4 md:gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {trustPillars.map((p, i) => (
@@ -413,7 +362,7 @@ export function AcademyPreview() {
             >
               <div className="inline-flex items-center justify-center size-11 rounded-full bg-rosegold/15 text-rosegold">{p.icon}</div>
               <div className="mt-4 font-serif text-lg text-onyx">{p.t}</div>
-              <p className="mt-1.5 text-sm text-onyx/65 leading-relaxed">{p.d}</p>
+              <p className="mt-1.5 text-sm text-onyx/80 leading-relaxed">{p.d}</p>
             </div>
           ))}
         </div>
@@ -535,7 +484,7 @@ export function AcademyPreview() {
                 />
                 <div className="flex-1">
                   <div className="font-serif text-lg text-onyx">{f.q}</div>
-                  {open === i && <p className="mt-2 text-sm text-onyx/70 leading-relaxed">{f.a}</p>}
+                  {open === i && <p className="mt-2 text-sm text-onyx/85 leading-relaxed">{f.a}</p>}
                 </div>
               </button>
             ))}

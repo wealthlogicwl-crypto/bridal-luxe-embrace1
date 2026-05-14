@@ -8,13 +8,13 @@ import redTraditional from "@/assets/bride-red-traditional.jpg";
 import team from "@/assets/bride-team.jpg";
 
 const items = [
-  { src: pink, label: "Pink Couture Bride", span: "row-span-2" },
-  { src: orange, label: "Sunkissed Saffron" },
-  { src: roseGold, label: "Rose Gold Glam" },
-  { src: ivory, label: "Ivory Romance" },
-  { src: team, label: "Behind The Scenes", span: "col-span-2" },
-  { src: redTraditional, label: "Royal Red" },
-  { src: redCouture, label: "Crimson Editorial" },
+  { src: pink, label: "Pink Couture Bride", span: "row-span-2", pos: "object-top" },
+  { src: orange, label: "Sunkissed Saffron", pos: "object-top" },
+  { src: roseGold, label: "Rose Gold Glam", pos: "object-top" },
+  { src: ivory, label: "Ivory Romance", pos: "object-top" },
+  { src: team, label: "Behind The Scenes", span: "col-span-2 row-span-2", pos: "object-center" },
+  { src: redTraditional, label: "Royal Red", pos: "object-top" },
+  { src: redCouture, label: "Crimson Editorial", pos: "object-top" },
 ];
 
 export function GalleryGrid() {
@@ -43,7 +43,7 @@ export function GalleryGrid() {
                 src={it.src}
                 alt={it.label}
                 loading="lazy"
-                className="h-full w-full object-cover object-top transition-transform duration-[1.4s] group-hover:scale-110"
+                className={`h-full w-full object-cover ${it.pos ?? "object-top"} transition-transform duration-[1.4s] group-hover:scale-110`}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-onyx/80 via-transparent to-transparent opacity-80" />
               <figcaption className="absolute bottom-3 left-3 right-3 text-xs tracking-[0.2em] uppercase text-ivory/90">

@@ -1,18 +1,33 @@
 import { Phone, MessageCircle, Calendar } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 
-const PHONE = "+917710002234";
-const WA = "https://wa.me/917710002234?text=" + encodeURIComponent("Hi Nikita, I'd like to book a bridal consultation.");
+const BRIDAL_PHONE = "+917710002234";
+const BRIDAL_WA_NUM = "917710002234";
 
-export function MobileCta() {
+function buildWa(num: string, msg: string) {
+  return `https://wa.me/${num}?text=${encodeURIComponent(msg)}`;
+}
+
+type CtaProps = {
+  phone?: string;
+  waNumber?: string;
+  message?: string;
+};
+
+export function MobileCta({
+  phone = BRIDAL_PHONE,
+  waNumber = BRIDAL_WA_NUM,
+  message = "Hi Nikita, I'd like to book a bridal consultation.",
+}: CtaProps) {
+  const wa = buildWa(waNumber, message);
   return (
     <div className="md:hidden fixed bottom-3 inset-x-3 z-40">
       <div className="glass rounded-full shadow-luxe flex items-center justify-between px-2 py-2">
-        <a href={`tel:${PHONE}`} className="flex-1 flex items-center justify-center gap-2 py-2 text-sm">
+        <a href={`tel:${phone}`} className="flex-1 flex items-center justify-center gap-2 py-2 text-sm">
           <Phone size={16} className="text-rosegold" /> Call
         </a>
         <a
-          href={WA}
+          href={wa}
           target="_blank"
           rel="noreferrer"
           className="flex-1 flex items-center justify-center gap-2 py-2 text-sm border-x border-border"
@@ -30,10 +45,14 @@ export function MobileCta() {
   );
 }
 
-export function FloatingWhatsapp() {
+export function FloatingWhatsapp({
+  waNumber = BRIDAL_WA_NUM,
+  message = "Hi Nikita, I'd like to book a consultation.",
+}: CtaProps) {
+  const wa = buildWa(waNumber, message);
   return (
     <a
-      href={WA}
+      href={wa}
       target="_blank"
       rel="noreferrer"
       aria-label="WhatsApp"
