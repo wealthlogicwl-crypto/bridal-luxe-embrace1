@@ -129,14 +129,6 @@ const microCopy = [
   { icon: <Star size={16} />, t: "Trusted by 200+ Students" },
 ];
 
-const transformations = [
-  { src: showcase1, label: "Pink Couture" },
-  { src: showcase2, label: "Rose Gold" },
-  { src: showcase3, label: "Ivory Romance" },
-  { src: showcase4, label: "Crimson Editorial" },
-  { src: showcase5, label: "Saffron Glow" },
-  { src: showcase6, label: "Royal Red" },
-];
 
 const trustPillars = [
   { icon: <Award size={20} />, t: "Student Certificates", d: "Industry-recognised certification handed to every graduate." },
