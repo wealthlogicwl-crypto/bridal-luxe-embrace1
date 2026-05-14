@@ -53,9 +53,31 @@ export function Footer() {
                 <span>Solus Building, 512, Hiranandani Estate, Thane West, Thane, Maharashtra 400607, India</span>
               </li>
             </ul>
-            <div className="mt-6 flex items-center gap-3">
-              <a href="https://instagram.com/nikksmakeupartist" target="_blank" rel="noreferrer" className="p-2 rounded-full glass hover:text-rosegold" aria-label="Instagram"><Instagram size={16} /></a>
-              <a href="https://youtube.com/@Nikksmakeupartist" target="_blank" rel="noreferrer" className="p-2 rounded-full glass hover:text-rosegold" aria-label="YouTube"><Youtube size={16} /></a>
+            <div className="mt-6 space-y-2">
+              <a
+                href="https://instagram.com/nikksmakeupartist"
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center gap-2 text-sm text-foreground/80 hover:text-rosegold"
+              >
+                <Instagram size={16} className="text-rosegold" /> @nikksmakeupartist
+              </a>
+              <a
+                href="https://instagram.com/nikksmakeoveracademy"
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center gap-2 text-sm text-foreground/80 hover:text-rosegold"
+              >
+                <Instagram size={16} className="text-rosegold" /> @nikksmakeoveracademy
+              </a>
+              <a
+                href="https://youtube.com/@Nikksmakeupartist"
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center gap-2 text-sm text-foreground/80 hover:text-rosegold"
+              >
+                <Youtube size={16} className="text-rosegold" /> @nikksmakeupartist
+              </a>
             </div>
           </div>
         </div>
