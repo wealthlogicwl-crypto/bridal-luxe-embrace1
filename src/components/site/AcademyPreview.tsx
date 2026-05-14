@@ -2,12 +2,6 @@ import { Check, GraduationCap, Sparkles, Crown, Scissors, TrendingUp, Award, Use
 import { useReveal } from "@/hooks/use-reveal";
 import { useState } from "react";
 import academyBg from "@/assets/bride-team.jpg";
-import showcase1 from "@/assets/bride-pink.jpg";
-import showcase2 from "@/assets/bride-rosegold.jpg";
-import showcase3 from "@/assets/bride-ivory.jpg";
-import showcase4 from "@/assets/bride-red-couture.jpg";
-import showcase5 from "@/assets/bride-orange.jpg";
-import showcase6 from "@/assets/bride-red-traditional.jpg";
 
 const WHATSAPP = "https://wa.me/919773226503";
 const PHONE = "+919773226503";
