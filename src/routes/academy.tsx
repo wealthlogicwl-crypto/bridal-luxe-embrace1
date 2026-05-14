@@ -47,7 +47,7 @@ function AcademyPage() {
         {/* Hero */}
         <section className="relative pt-36 pb-20 md:pt-44 md:pb-24 overflow-hidden">
           <img src={studio} alt="" className="absolute inset-0 h-full w-full object-cover opacity-25" />
-          <div className="absolute inset-0 bg-gradient-to-b from-onyx/70 via-onyx/85 to-ivory" />
+          <div className="absolute inset-0 bg-gradient-to-b from-onyx/80 via-onyx/90 to-onyx" />
           <div className="container-luxe relative text-center">
             <p className="text-xs tracking-[0.35em] uppercase text-rosegold">Nikks Makeup Academy</p>
             <h1 className="mt-4 font-serif text-5xl md:text-7xl leading-[1.05]">
