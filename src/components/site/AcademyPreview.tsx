@@ -366,43 +366,6 @@ export function AcademyPreview() {
           {courses.map((c, i) => <CourseCard key={c.title} c={c} i={i} />)}
         </div>
 
-        {/* Cinematic transformation showcase */}
-        <div className="reveal mt-20 md:mt-24">
-          <div className="text-center max-w-2xl mx-auto">
-            <p className="text-xs tracking-[0.35em] uppercase text-rosegold">Student Transformations</p>
-            <h3 className="mt-3 font-serif text-3xl md:text-4xl">
-              Cinematic <span className="italic gradient-text">before & after</span> bridal artistry.
-            </h3>
-            <p className="mt-3 text-onyx/65 text-sm md:text-base">
-              Real student work — soft lighting, editorial finish, hand-crafted under live mentorship.
-            </p>
-          </div>
-          <div className="mt-10 -mx-4 md:mx-0 overflow-x-auto scroll-smooth snap-x snap-mandatory pb-4">
-            <div className="flex gap-4 md:gap-5 px-4 md:px-0 md:grid md:grid-cols-3 md:gap-6">
-              {transformations.map((t, i) => (
-                <figure
-                  key={t.label}
-                  className="reveal snap-center shrink-0 w-[78%] sm:w-[55%] md:w-auto relative aspect-[3/4] overflow-hidden rounded-3xl group shadow-luxe"
-                  style={{ transitionDelay: `${i * 80}ms` }}
-                >
-                  <img
-                    src={t.src}
-                    alt={`Student transformation — ${t.label}`}
-                    loading="lazy"
-                    className="h-full w-full object-cover object-top transition-transform duration-[1.6s] group-hover:scale-110"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-onyx/80 via-onyx/10 to-transparent" />
-                  <figcaption className="absolute left-4 right-4 bottom-4 text-ivory">
-                    <div className="text-[10px] tracking-[0.3em] uppercase text-rosegold">By Student</div>
-                    <div className="font-serif text-xl mt-0.5">{t.label}</div>
-                  </figcaption>
-                  <span aria-hidden className="absolute top-3 right-3 text-[10px] tracking-[0.25em] uppercase glass px-3 py-1 rounded-full text-ivory">After</span>
-                </figure>
-              ))}
-            </div>
-          </div>
-        </div>
-
         {/* Trust pillars */}
         <div className="reveal mt-20 grid gap-4 md:gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {trustPillars.map((p, i) => (
