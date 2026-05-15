@@ -9,13 +9,13 @@ import studio from "@/assets/studio.jpg";
 
 const ACADEMY_WA_NUM = "919773226503";
 const ACADEMY_PHONE = "+919773226503";
-const consultMsg = "Hi Nikita, I'd like to book an Academy Consultation.";
+const consultMsg = "Hi Nikks Makeover Academy Team, I'd like to book an Academy Consultation.";
 const consultHref = `https://wa.me/${ACADEMY_WA_NUM}?text=${encodeURIComponent(consultMsg)}`;
 
 export const Route = createFileRoute("/academy")({
   head: () => ({
     meta: [
-      { title: "Best Makeup Academy in Thane · Nikks Makeup Academy" },
+      { title: "Best Makeup Academy in Thane · Nikks Makeover Academy" },
       {
         name: "description",
         content:
@@ -26,7 +26,7 @@ export const Route = createFileRoute("/academy")({
         content:
           "Best Makeup Academy in Thane, Professional Makeup Course, Bridal Makeup Training, Hairstyling Classes, Makeup Artist Certification Course",
       },
-      { property: "og:title", content: "Nikks Makeup Academy · Thane" },
+      { property: "og:title", content: "Nikks Makeover Academy · Thane" },
       {
         property: "og:description",
         content:
@@ -49,7 +49,7 @@ function AcademyPage() {
           <img src={studio} alt="" className="absolute inset-0 h-full w-full object-cover opacity-25" />
           <div className="absolute inset-0 bg-gradient-to-b from-onyx/80 via-onyx/90 to-onyx" />
           <div className="container-luxe relative text-center">
-            <p className="text-xs tracking-[0.35em] uppercase text-rosegold">Nikks Makeup Academy</p>
+            <p className="text-xs tracking-[0.35em] uppercase text-rosegold">Nikks Makeover Academy</p>
             <h1 className="mt-4 font-serif text-5xl md:text-7xl leading-[1.05]">
               Build a career in <span className="italic gradient-text">luxury beauty.</span>
             </h1>

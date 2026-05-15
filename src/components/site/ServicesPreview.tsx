@@ -128,7 +128,7 @@ function PackageCard({ p, i }: { p: Pkg; i: number }) {
         ))}
 
         <a
-          href={`${WHATSAPP}?text=${encodeURIComponent(`Hi Nikita, I'd like to enquire about: ${p.title} (${p.price})`)}`}
+          href={`${WHATSAPP}?text=${encodeURIComponent(`Hi Team Nikksmakeupartist, I'd like to enquire about: ${p.title} (${p.price})`)}`}
           target="_blank" rel="noreferrer"
           className="mt-7 inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full gradient-rosegold text-onyx font-medium hover-lift shadow-glow"
         >

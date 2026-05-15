@@ -139,7 +139,7 @@ const trustPillars = [
 
 const faqs = [
   { q: "Do I need prior makeup experience?", a: "No prior experience is required for our Beginner and Self Makeup courses. Advanced courses welcome students of all levels — we adapt to your pace." },
-  { q: "Do you provide certification?", a: "Yes — every student receives a Nikks Makeup Academy certificate on successful completion, recognised by industry studios and salons." },
+  { q: "Do you provide certification?", a: "Yes — every student receives a Nikks Makeover Academy certificate on successful completion, recognised by industry studios and salons." },
   { q: "Are batches small and personalised?", a: "Absolutely. Batches are kept intentionally small so every student gets one-on-one mentorship and live practice with real models." },
   { q: "Do you offer placement assistance?", a: "Top students receive internship and freelancing assistance with the Nikks team and our partner studios across Mumbai." },
   { q: "Can I pay in installments?", a: "Yes, flexible payment plans are available for the 30-day Professional Course. Reach out on WhatsApp to discuss." },
@@ -156,7 +156,7 @@ const guidelines = [
 ];
 
 function CourseCard({ c, i }: { c: Course; i: number }) {
-  const enrolHref = `${WHATSAPP}?text=${encodeURIComponent(`Hi Nikita, I'd like to enroll in: ${c.title} (${c.price})`)}`;
+  const enrolHref = `${WHATSAPP}?text=${encodeURIComponent(`Hi Nikks Makeover Academy Team, I'd like to enroll in: ${c.title} (${c.price})`)}`;
   return (
     <article
       className="reveal group relative overflow-hidden rounded-3xl glass-light border border-rosegold/20 transition-all duration-500 hover:-translate-y-2 hover:border-rosegold/60 hover:shadow-[0_30px_60px_-20px_color-mix(in_oklab,var(--rosegold)_45%,transparent)] flex flex-col p-7 md:p-8"
@@ -241,7 +241,7 @@ function ConsultationForm() {
 
   const onSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const text = `Hi Nikita, I'd like to book a Free Career Consultation.%0A%0AName: ${form.name}%0APhone: ${form.phone}%0ACourse: ${form.course}%0AMessage: ${form.message}`;
+    const text = `Hi Nikks Makeover Academy Team, I'd like to book a Free Career Consultation.%0A%0AName: ${form.name}%0APhone: ${form.phone}%0ACourse: ${form.course}%0AMessage: ${form.message}`;
     window.open(`${WHATSAPP}?text=${text}`, "_blank");
     setSubmitted(true);
   };
@@ -294,7 +294,7 @@ export function AcademyPreview() {
   useReveal();
   const [open, setOpen] = useState<number | null>(0);
 
-  const consultHref = `${WHATSAPP}?text=${encodeURIComponent("Hi Nikita, I'd like to book a Free Career Consultation for the Academy.")}`;
+  const consultHref = `${WHATSAPP}?text=${encodeURIComponent("Hi Nikks Makeover Academy Team, I'd like to book a Free Career Consultation for the Academy.")}`;
 
   return (
     <section id="academy" className="relative bg-ivory text-onyx overflow-hidden">
@@ -312,7 +312,7 @@ export function AcademyPreview() {
         <div className="reveal text-center max-w-3xl mx-auto">
           <p className="text-xs tracking-[0.35em] uppercase text-rosegold">The Academy</p>
           <h2 className="mt-4 font-serif text-4xl md:text-5xl lg:text-6xl leading-[1.05]">
-            Nikks Makeup Academy
+            Nikks Makeover Academy
             <br />
             <span className="italic gradient-text">Professional Courses</span>
           </h2>
@@ -451,7 +451,7 @@ export function AcademyPreview() {
               <span className="italic gradient-text"> with every course.</span>
             </h3>
             <p className="mt-3 text-ivory/75 max-w-2xl leading-relaxed">
-              Every graduate receives a Nikks Makeup Academy certificate, internship guidance,
+              Every graduate receives a Nikks Makeover Academy certificate, internship guidance,
               and lifelong access to our artist community.
             </p>
           </div>

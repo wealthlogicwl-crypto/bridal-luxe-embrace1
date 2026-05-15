@@ -44,7 +44,7 @@ function ContactPage() {
       return;
     }
     setErrors({});
-    const text = `Hello Nikks team! I'd like to enquire.%0A%0AName: ${encodeURIComponent(parsed.data.name)}%0APhone: ${encodeURIComponent(parsed.data.phone)}%0AInterest: ${parsed.data.type}%0AEvent date: ${encodeURIComponent(parsed.data.date ?? "")}%0AMessage: ${encodeURIComponent(parsed.data.message ?? "")}`;
+    const text = `Hi Team Nikksmakeupartist, I'd like to enquire.%0A%0AName: ${encodeURIComponent(parsed.data.name)}%0APhone: ${encodeURIComponent(parsed.data.phone)}%0AInterest: ${parsed.data.type}%0AEvent date: ${encodeURIComponent(parsed.data.date ?? "")}%0AMessage: ${encodeURIComponent(parsed.data.message ?? "")}`;
     window.open(`https://wa.me/917710002234?text=${text}`, "_blank");
     setStatus("ok");
     e.currentTarget.reset();

@@ -100,6 +100,25 @@ function RootShell({ children }: { children: React.ReactNode }) {
     <html lang="en">
       <head>
         <HeadContent />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2164822840931687');
+fbq('track', 'PageView');`,
+          }}
+        />
+        <noscript
+          dangerouslySetInnerHTML={{
+            __html: `<img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2164822840931687&ev=PageView&noscript=1" />`,
+          }}
+        />
       </head>
       <body>
         {children}
@@ -111,6 +130,33 @@ function RootShell({ children }: { children: React.ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const router = useRouter();
+
+  if (typeof window !== "undefined") {
+    // Track SPA navigations + global CTA clicks once
+    const w = window as any;
+    if (!w.__fbqWired) {
+      w.__fbqWired = true;
+      router.subscribe("onResolved", () => {
+        w.fbq?.("track", "PageView");
+      });
+      document.addEventListener("click", (e) => {
+        const el = (e.target as HTMLElement)?.closest("a,button");
+        if (!el) return;
+        const href = (el as HTMLAnchorElement).href || "";
+        const text = (el.textContent || "").toLowerCase();
+        if (href.includes("wa.me") || href.startsWith("tel:")) {
+          w.fbq?.("track", "Contact", { method: href.includes("wa.me") ? "whatsapp" : "phone" });
+          w.fbq?.("trackCustom", "CTAClick", { label: text.slice(0, 60) });
+        } else if (/book|enroll|consult|enquire|inquiry/.test(text)) {
+          w.fbq?.("trackCustom", "CTAClick", { label: text.slice(0, 60) });
+        }
+      });
+      document.addEventListener("submit", () => {
+        w.fbq?.("track", "Lead");
+      });
+    }
+  }
 
   return (
     <QueryClientProvider client={queryClient}>
