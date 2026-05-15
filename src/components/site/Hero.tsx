@@ -87,7 +87,7 @@ export function Hero() {
       </a>
 
       {/* Scroll cue */}
-      <div className="hidden md:block absolute bottom-8 left-1/2 -translate-x-1/2 text-[10px] tracking-[0.4em] text-foreground/60 uppercase">
+      <div className="hidden lg:block absolute bottom-6 right-8 text-[10px] tracking-[0.4em] text-foreground/50 uppercase pointer-events-none">
         Scroll
       </div>
     </section>
