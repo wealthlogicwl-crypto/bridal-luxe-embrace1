@@ -130,6 +130,33 @@ fbq('track', 'PageView');`,
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const router = useRouter();
+
+  if (typeof window !== "undefined") {
+    // Track SPA navigations + global CTA clicks once
+    const w = window as any;
+    if (!w.__fbqWired) {
+      w.__fbqWired = true;
+      router.subscribe("onResolved", () => {
+        w.fbq?.("track", "PageView");
+      });
+      document.addEventListener("click", (e) => {
+        const el = (e.target as HTMLElement)?.closest("a,button");
+        if (!el) return;
+        const href = (el as HTMLAnchorElement).href || "";
+        const text = (el.textContent || "").toLowerCase();
+        if (href.includes("wa.me") || href.startsWith("tel:")) {
+          w.fbq?.("track", "Contact", { method: href.includes("wa.me") ? "whatsapp" : "phone" });
+          w.fbq?.("trackCustom", "CTAClick", { label: text.slice(0, 60) });
+        } else if (/book|enroll|consult|enquire|inquiry/.test(text)) {
+          w.fbq?.("trackCustom", "CTAClick", { label: text.slice(0, 60) });
+        }
+      });
+      document.addEventListener("submit", () => {
+        w.fbq?.("track", "Lead");
+      });
+    }
+  }
 
   return (
     <QueryClientProvider client={queryClient}>
