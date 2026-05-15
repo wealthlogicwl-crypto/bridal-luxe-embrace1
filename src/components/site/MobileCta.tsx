@@ -17,7 +17,7 @@ type CtaProps = {
 export function MobileCta({
   phone = BRIDAL_PHONE,
   waNumber = BRIDAL_WA_NUM,
-  message = "Hi Nikita, I'd like to book a bridal consultation.",
+  message = "Hi Team Nikksmakeupartist, I'd like to book a bridal consultation.",
 }: CtaProps) {
   const wa = buildWa(waNumber, message);
   return (
@@ -47,7 +47,7 @@ export function MobileCta({
 
 export function FloatingWhatsapp({
   waNumber = BRIDAL_WA_NUM,
-  message = "Hi Nikita, I'd like to book a consultation.",
+  message = "Hi Team Nikksmakeupartist, I'd like to book a consultation.",
 }: CtaProps) {
   const wa = buildWa(waNumber, message);
   return (
