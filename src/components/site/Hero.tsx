@@ -59,16 +59,16 @@ export function Hero() {
           </div>
 
           {/* Trust badges */}
-          <div className="mt-12 grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-2xl animate-fade-up [animation-delay:.5s]">
+          <div className="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 max-w-2xl animate-fade-up [animation-delay:.5s]">
             {[
-              { icon: <Star size={16} className="fill-rosegold text-rosegold" />, label: "5.0 Rating" },
-              { label: "70+ Verified Reviews" },
+              { icon: <Star size={14} className="fill-rosegold text-rosegold shrink-0" />, label: "5.0 Rating" },
+              { label: "70+ Reviews" },
               { label: "Bridal Specialists" },
-              { label: "Premium Luxury Kit" },
+              { label: "Luxury Kit" },
             ].map((b, i) => (
-              <div key={i} className="glass rounded-xl px-3 py-3 text-xs flex items-center gap-2">
-                {b.icon ?? <Sparkles size={14} className="text-rosegold" />}
-                <span className="text-foreground/85">{b.label}</span>
+              <div key={i} className="glass rounded-xl px-2.5 py-2.5 text-[11px] sm:text-xs flex items-center gap-1.5 min-w-0">
+                {b.icon ?? <Sparkles size={13} className="text-rosegold shrink-0" />}
+                <span className="text-foreground/85 truncate">{b.label}</span>
               </div>
             ))}
           </div>
@@ -87,7 +87,7 @@ export function Hero() {
       </a>
 
       {/* Scroll cue */}
-      <div className="hidden md:block absolute bottom-8 left-1/2 -translate-x-1/2 text-[10px] tracking-[0.4em] text-foreground/60 uppercase">
+      <div className="hidden lg:block absolute bottom-6 right-8 text-[10px] tracking-[0.4em] text-foreground/50 uppercase pointer-events-none">
         Scroll
       </div>
     </section>
